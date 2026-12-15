@@ -1,0 +1,16 @@
+.build/
+dist/
+tmp/
+*.local.js
+*.local.json
+*.local.html
+*.pdf
+*.lnk
+*.exe
+*.log
+WeekPlan-*.json
+周计划-*.json
+.env
+.env.*
+.vs/
+.idea/
